@@ -1,0 +1,431 @@
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at writeLeads (src\lib\leads-store.ts:399:24)
+    at async (src\lib\leads-store.ts:510:5)
+  397 |   await ensureStore();
+  398 |   const tmpPath = uniqueTmpPath(leadsPath);
+> 399 |   const payload = JSON.stringify(leads, null, 2);
+      |                        ^
+  400 |   await writeFile(tmpPath, payload, "utf8");
+  401 |   for (let attempt = 0; attempt < 8; attempt += 1) {
+  402 |     try {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
+⨯ RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at GET (src\app\api\leads\route.ts:91:23)
+  89 | export async function GET() {
+  90 |   const leads = await listLeads();
+> 91 |   return NextResponse.json(leads);
+     |                       ^
+  92 | }
+  93 |
+  94 | export async function POST(request: Request) {
